@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Página Inicial | Messi 10{% endblock %}
+
+{% block content %}
+<section class="container py-5">
+    <div class="content-panel p-4 p-md-5 shadow-sm">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+                <p class="text-primary fw-bold text-uppercase mb-2">O craque argentino</p>
+                <h1 class="display-4 fw-bold">Lionel Messi</h1>
+                <p class="lead">Um dos maiores jogadores da história do futebol, conhecido por sua habilidade, criatividade e precisão.</p>
+            </div>
+            <div class="col-lg-5">
+                <img class="img-fluid rounded shadow" src="https://www.chromethemer.com/wallpapers/chromebook-wallpapers/images/960/lionel-messi-football-chromebook-wallpaper.jpg" alt="Lionel Messi jogando futebol">
+            </div>
+        </div>
+
+        <hr class="my-4">
+
+        <h2 class="h4 fw-bold">Um pouco sobre Messi</h2>
+        <div class="row g-3 mt-1">
+            <div class="col-md-4">
+                <div class="p-3 rounded" style="background-color: #e8f6fc; border-left: 4px solid #168dcc;">
+                    <strong>Nascimento</strong>
+                    <p class="mb-0">24 de junho de 1987, em Rosario, Argentina.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 rounded" style="background-color: #fff6d8; border-left: 4px solid #f4c542;">
+                    <strong>Posição</strong>
+                    <p class="mb-0">Atacante e camisa 10.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 rounded" style="background-color: #e8f6fc; border-left: 4px solid #062c54;">
+                    <strong>Maior título</strong>
+                    <p class="mb-0">Campeão da Copa do Mundo de 2022.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
